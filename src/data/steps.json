@@ -1,0 +1,240 @@
+[
+  {
+    "id": "step_1",
+    "locationId": "home_morning",
+    "sceneAsset": "scene_bathroom",
+    "titleKey": "step1.title",
+    "locationKey": "step1.location",
+    "dialogueKey": "step1.dialogue",
+    "questionKey": "step1.question",
+    "hintKey": "step1.hint",
+    "badgeId": "water_saver",
+    "choices": [
+      {
+        "id": "c1_run",
+        "labelKey": "step1.choices.run.label",
+        "descKey": "step1.choices.run.desc",
+        "icon": "tap-running",
+        "isCorrect": false,
+        "energyDelta": -10,
+        "feedbackKey": "step1.choices.run.feedback",
+        "mascotMood": "sad"
+      },
+      {
+        "id": "c1_off",
+        "labelKey": "step1.choices.off.label",
+        "descKey": "step1.choices.off.desc",
+        "icon": "tap-off",
+        "isCorrect": true,
+        "energyDelta": 8,
+        "feedbackKey": "step1.choices.off.feedback",
+        "mascotMood": "happy"
+      }
+    ],
+    "nextStepId": "step_2"
+  },
+  {
+    "id": "step_2",
+    "locationId": "home_breakfast",
+    "sceneAsset": "scene_kitchen",
+    "titleKey": "step2.title",
+    "locationKey": "step2.location",
+    "dialogueKey": "step2.dialogue",
+    "questionKey": "step2.question",
+    "hintKey": "step2.hint",
+    "badgeId": "food_hero",
+    "choices": [
+      {
+        "id": "c2_compound",
+        "labelKey": "step2.choices.compound.label",
+        "descKey": "step2.choices.compound.desc",
+        "icon": "dump-open",
+        "isCorrect": false,
+        "energyDelta": -10,
+        "feedbackKey": "step2.choices.compound.feedback",
+        "mascotMood": "sad"
+      },
+      {
+        "id": "c2_biobin",
+        "labelKey": "step2.choices.biobin.label",
+        "descKey": "step2.choices.biobin.desc",
+        "icon": "bio-bin",
+        "isCorrect": true,
+        "energyDelta": 8,
+        "feedbackKey": "step2.choices.biobin.feedback",
+        "mascotMood": "happy"
+      }
+    ],
+    "nextStepId": "step_3"
+  },
+  {
+    "id": "step_3",
+    "locationId": "school_bus",
+    "sceneAsset": "scene_bus",
+    "titleKey": "step3.title",
+    "locationKey": "step3.location",
+    "dialogueKey": "step3.dialogue",
+    "questionKey": "step3.question",
+    "hintKey": "step3.hint",
+    "badgeId": "wrapper_guardian",
+    "choices": [
+      {
+        "id": "c3_toss",
+        "labelKey": "step3.choices.toss.label",
+        "descKey": "step3.choices.toss.desc",
+        "icon": "litter-road",
+        "isCorrect": false,
+        "energyDelta": -10,
+        "feedbackKey": "step3.choices.toss.feedback",
+        "mascotMood": "sad"
+      },
+      {
+        "id": "c3_pocket",
+        "labelKey": "step3.choices.pocket.label",
+        "descKey": "step3.choices.pocket.desc",
+        "icon": "pocket-bin",
+        "isCorrect": true,
+        "energyDelta": 8,
+        "feedbackKey": "step3.choices.pocket.feedback",
+        "mascotMood": "happy"
+      }
+    ],
+    "nextStepId": "step_4"
+  },
+  {
+    "id": "step_4",
+    "locationId": "school_meal",
+    "sceneAsset": "scene_canteen",
+    "titleKey": "step4.title",
+    "locationKey": "step4.location",
+    "dialogueKey": "step4.dialogue",
+    "questionKey": "step4.question",
+    "hintKey": "step4.hint",
+    "badgeId": "lunch_champion",
+    "choices": [
+      {
+        "id": "c4_excess",
+        "labelKey": "step4.choices.excess.label",
+        "descKey": "step4.choices.excess.desc",
+        "icon": "plate-overflow",
+        "isCorrect": false,
+        "energyDelta": -10,
+        "feedbackKey": "step4.choices.excess.feedback",
+        "mascotMood": "sad"
+      },
+      {
+        "id": "c4_sufficient",
+        "labelKey": "step4.choices.sufficient.label",
+        "descKey": "step4.choices.sufficient.desc",
+        "icon": "plate-clean",
+        "isCorrect": true,
+        "energyDelta": 8,
+        "feedbackKey": "step4.choices.sufficient.feedback",
+        "mascotMood": "happy"
+      }
+    ],
+    "nextStepId": "step_5"
+  },
+  {
+    "id": "step_5",
+    "locationId": "school_classroom",
+    "sceneAsset": "scene_classroom",
+    "titleKey": "step5.title",
+    "locationKey": "step5.location",
+    "dialogueKey": "step5.dialogue",
+    "questionKey": "step5.question",
+    "hintKey": "step5.hint",
+    "badgeId": "paper_guardian",
+    "choices": [
+      {
+        "id": "c5_fresh",
+        "labelKey": "step5.choices.fresh.label",
+        "descKey": "step5.choices.fresh.desc",
+        "icon": "fresh-notebook",
+        "isCorrect": false,
+        "energyDelta": -10,
+        "feedbackKey": "step5.choices.fresh.feedback",
+        "mascotMood": "sad"
+      },
+      {
+        "id": "c5_scrap",
+        "labelKey": "step5.choices.scrap.label",
+        "descKey": "step5.choices.scrap.desc",
+        "icon": "scrap-paper",
+        "isCorrect": true,
+        "energyDelta": 8,
+        "feedbackKey": "step5.choices.scrap.feedback",
+        "mascotMood": "happy"
+      }
+    ],
+    "nextStepId": "step_6"
+  },
+  {
+    "id": "step_6",
+    "locationId": "home_wardrobe",
+    "sceneAsset": "scene_wardrobe",
+    "titleKey": "step6.title",
+    "locationKey": "step6.location",
+    "dialogueKey": "step6.dialogue",
+    "questionKey": "step6.question",
+    "hintKey": "step6.hint",
+    "badgeId": "reuse_champion",
+    "choices": [
+      {
+        "id": "c6_discard",
+        "labelKey": "step6.choices.discard.label",
+        "descKey": "step6.choices.discard.desc",
+        "icon": "discard-clothes",
+        "isCorrect": false,
+        "energyDelta": -10,
+        "feedbackKey": "step6.choices.discard.feedback",
+        "mascotMood": "sad"
+      },
+      {
+        "id": "c6_wear",
+        "labelKey": "step6.choices.wear.label",
+        "descKey": "step6.choices.wear.desc",
+        "icon": "wear-happy",
+        "isCorrect": true,
+        "energyDelta": 8,
+        "feedbackKey": "step6.choices.wear.feedback",
+        "mascotMood": "happy"
+      }
+    ],
+    "nextStepId": "step_7"
+  },
+  {
+    "id": "step_7",
+    "locationId": "community_swap_shop",
+    "sceneAsset": "scene_swapshop",
+    "titleKey": "step7.title",
+    "locationKey": "step7.location",
+    "dialogueKey": "step7.dialogue",
+    "questionKey": "step7.question",
+    "hintKey": "step7.hint",
+    "badgeId": "swap_hero",
+    "choices": [
+      {
+        "id": "c7_uncheck",
+        "labelKey": "step7.choices.uncheck.label",
+        "descKey": "step7.choices.uncheck.desc",
+        "icon": "messy-bundle",
+        "isCorrect": false,
+        "energyDelta": -10,
+        "feedbackKey": "step7.choices.uncheck.feedback",
+        "mascotMood": "sad"
+      },
+      {
+        "id": "c7_checkfold",
+        "labelKey": "step7.choices.checkfold.label",
+        "descKey": "step7.choices.checkfold.desc",
+        "icon": "folded-clean",
+        "isCorrect": true,
+        "energyDelta": 8,
+        "feedbackKey": "step7.choices.checkfold.feedback",
+        "mascotMood": "happy"
+      }
+    ],
+    "nextStepId": null
+  }
+]

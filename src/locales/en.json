@@ -1,0 +1,188 @@
+{
+  "app": {
+    "title": "Destination Race",
+    "tagline": "Your Day. Your Planet. Every Choice Counts!",
+    "campaignBadge": "Eco Awareness Mission",
+    "language": "Language",
+    "sound": "Sound",
+    "soundOn": "Sound On",
+    "soundOff": "Sound Muted",
+    "energy": "Energy",
+    "progress": "Journey Progress",
+    "stepOf": "Step {current} of {total}",
+    "restart": "Restart Day",
+    "play": "Start Journey",
+    "continue": "Continue",
+    "nextStep": "Move Ahead",
+    "tryAgain": "Try Again",
+    "reviewChoices": "Review Day",
+    "ready": "Ready to decide!",
+    "tapToOpen": "Tap to make your choice!"
+  },
+  "mascot": {
+    "name": "Kiran",
+    "role": "Your Eco-Guide",
+    "greeting": "Hey there! Ready to power through the day with smart eco-choices? Let's go!",
+    "cheer": "Awesome choice! That's how we protect our neighborhood!",
+    "encourage": "Oops! Don't worry, every stumble is a chance to learn. Let's fix this!",
+    "tapPrompt": "Click the unlocked pin on the map to begin!"
+  },
+  "step1": {
+    "location": "Home • Morning Wash",
+    "title": "Morning Toothbrushing",
+    "dialogue": "Good morning! You're brushing your teeth before school. The tap is right there, gushing clean water while you brush...",
+    "question": "What will you do with the tap while brushing?",
+    "hint": "Clean water takes energy to treat and pump!",
+    "choices": {
+      "run": {
+        "label": "Leave tap running",
+        "desc": "Keep it flowing while you scrub your teeth",
+        "feedback": "Whoops! Leaving the tap running wastes nearly 6 liters of fresh water every minute! Turning it off saves precious clean water."
+      },
+      "off": {
+        "label": "Turn the tap off",
+        "desc": "Turn it off and only open it when rinsing",
+        "feedback": "Spot on! Turning off the tap while scrubbing saves over 15 liters of drinking water every single day. Hero move!"
+      }
+    }
+  },
+  "step2": {
+    "location": "Home • Kitchen / Compound",
+    "title": "Breakfast Food Scraps",
+    "dialogue": "Breakfast is done! You've got banana peels and leftover eggshells. Where do these organic scraps belong?",
+    "question": "Where should these food scraps go?",
+    "hint": "Organic waste can rot harmlessly or become super compost!",
+    "choices": {
+      "compound": {
+        "label": "Throw in open compound",
+        "desc": "Toss it in the backyard or open dirt patch",
+        "feedback": "Uh-oh! Throwing wet waste in open compounds attracts flies, pests, and creates nasty foul odors. It should go to segregated composting!"
+      },
+      "biobin": {
+        "label": "Place in Green Bio-Bin",
+        "desc": "Segregate into the organic wet-waste bin for composting",
+        "feedback": "Brilliant! Segregating organic waste at source keeps our surroundings hygienic and turns kitchen scraps into rich black soil compost!"
+      }
+    }
+  },
+  "step3": {
+    "location": "School Bus • On the Road",
+    "title": "The Sweet Snack Wrapper",
+    "dialogue": "You're riding the bus with friends and finish a delicious chocolate bar. You're holding the plastic wrapper...",
+    "question": "What's the right move with the empty wrapper?",
+    "hint": "Roadside litter clogs storm drains and chokes street animals.",
+    "choices": {
+      "toss": {
+        "label": "Toss it on bus floor or out the window",
+        "desc": "Nobody's watching, just let it fly out",
+        "feedback": "Ouch! Littering out of buses clogs drains, causes urban floods during monsoon, and harms street animals who mistake plastic for food."
+      },
+      "pocket": {
+        "label": "Pocket it until school bin",
+        "desc": "Slip it into your bag/pocket and bin it at school",
+        "feedback": "High five! Keeping your wrapper until you reach a dry-waste bin stops litter at source. True eco-citizen behavior!"
+      }
+    }
+  },
+  "step4": {
+    "location": "School • Mid-Day Meal Canteen",
+    "title": "Lunchtime Portioning",
+    "dialogue": "The midday meal aroma is amazing! Rice, hot curry, and veggies are being served at the counter.",
+    "question": "How much food will you ask the server to plate?",
+    "hint": "Think about your stomach size before loading up your plate!",
+    "choices": {
+      "excess": {
+        "label": "Heap extra food just in case",
+        "desc": "Take more than you can eat and scrape leftovers into trash",
+        "feedback": "Oh no! Wasting cooked food wastes the farmer's hard work, water, and fuel. Over 40% of wasted food in schools ends up in landfills."
+      },
+      "sufficient": {
+        "label": "Take only what you can finish",
+        "desc": "Take a sensible portion; you can always ask for seconds",
+        "feedback": "Perfect! Respecting food by taking only sufficient portions means zero waste on your plate. You can always ask for seconds if hungry!"
+      }
+    }
+  },
+  "step5": {
+    "location": "School • Classroom Desk",
+    "title": "Origami Paper Craft",
+    "dialogue": "Free period! Your desk-mate suggests making origami paper boats and planes for fun before the bell rings.",
+    "question": "Where will you get the paper for folding?",
+    "hint": "Fresh paper comes from chopped trees and industrial processing.",
+    "choices": {
+      "fresh": {
+        "label": "Tear a crisp new page",
+        "desc": "Rip out a clean blank sheet from your new notebook",
+        "feedback": "Not cool! Notebook paper took trees, water, and energy to produce. Tearing fresh pages for doodle toys wastes valuable study materials."
+      },
+      "scrap": {
+        "label": "Use scrap or used rough paper",
+        "desc": "Find used one-sided worksheets or scrap newspaper",
+        "feedback": "Creative genius! Scrap paper makes just as awesome boats, and you saved a fresh notebook page from going straight to the bin!"
+      }
+    }
+  },
+  "step6": {
+    "location": "Back Home (Evening)",
+    "title": "The Faded Favorite Shirt",
+    "dialogue": "Back home after school! You open your wardrobe and see your favorite comfy cotton t-shirt. The color looks a bit faded.",
+    "question": "What will you do with this shirt?",
+    "hint": "The fashion industry is one of the world's biggest waste creators.",
+    "choices": {
+      "discard": {
+        "label": "Discard and demand a brand new one",
+        "desc": "Throw it in the trash and insist on buying new clothes",
+        "feedback": "Careful! Fast fashion generates tons of textile landfill waste. Making one cotton shirt takes 2,700 liters of water! Wear clothes as long as possible."
+      },
+      "wear": {
+        "label": "Keep wearing it with pride",
+        "desc": "It fits comfortably and is great for home and play",
+        "feedback": "Champion attitude! Extending a garment's life by just 9 months reduces its carbon and waste footprint by 30%. Vintage style rocks!"
+      }
+    }
+  },
+  "step7": {
+    "location": "Neighborhood • Swap Shop",
+    "title": "Community Clothes Donation",
+    "dialogue": "Your local youth club runs a 'Swap Shop' where citizens donate and exchange pre-loved clothes to prevent textile waste.",
+    "question": "How will you prepare the clothes you want to donate?",
+    "hint": "Donation is about dignity and reuse, not dumping unwearable rags.",
+    "choices": {
+      "uncheck": {
+        "label": "Hand over torn, unwashed items in a heap",
+        "desc": "Dump everything without checking for tears or missing buttons",
+        "feedback": "Not quite! Handing over stained or torn clothes burdens volunteers and ends up dumped. Donation must be wearable and respectful."
+      },
+      "checkfold": {
+        "label": "Check, wash, fold wearable clothes neatly",
+        "desc": "Ensure items are clean and intact, ready for someone else to love",
+        "feedback": "Gold standard! Donating clean, folded, wearable items ensures circular fashion works smoothly and treats the next wearer with dignity!"
+      }
+    }
+  },
+  "endgame": {
+    "win": {
+      "badge": "Eco Champion Badge",
+      "headline": "Day Completed! You're an Eco Champion!",
+      "subhead": "You navigated the day with mindful choices, kept your energy vibrant, and proved that small source-level habits change our world.",
+      "statsTitle": "Day Impact Summary",
+      "energyRemaining": "Final Energy Remaining",
+      "correctCount": "Eco Choices Made",
+      "takeaways": [
+        "Water & Power: Turn taps off while brushing to save 15L daily.",
+        "Wet Waste: Segregate kitchen scraps into bio-bins for rich compost.",
+        "Dry Waste: Pocket wrappers until you reach a proper dustbin.",
+        "Food: Take only what you need — zero plate waste saves lives & resources.",
+        "Reduce & Reuse: Extend the life of clothes and reuse scrap paper."
+      ],
+      "shareMessage": "I completed Destination Race as an Eco Champion! Can you beat my score?"
+    },
+    "depleted": {
+      "headline": "Energy Drained — Let's Recharge!",
+      "subhead": "A few habits drained your eco-battery today. But real-life change is all about practice and learning!",
+      "tipTitle": "Key Takeaway for Tomorrow",
+      "tipText": "Remember: source-level waste management means stopping waste BEFORE it starts — turn off taps, bin food scraps in bio-bins, and reuse before replacing.",
+      "button": "Recharge & Start A New Day"
+    }
+  }
+}
